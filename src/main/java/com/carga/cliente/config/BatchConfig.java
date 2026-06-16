@@ -41,7 +41,7 @@ public class BatchConfig {
     public ItemWriter<Persona> personaWriter() {
         return (Chunk<? extends Persona> chunk) -> {
             for (Persona persona : chunk) {
-                logger.info("{Persona procesada: []}"+ persona.toString());
+                logger.info("{Persona procesadas: []}"+ persona.toString());
                // System.out.println("Persona procesada: " + persona);
             }
         };
